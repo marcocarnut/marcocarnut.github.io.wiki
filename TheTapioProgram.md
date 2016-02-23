@@ -10,11 +10,11 @@ Interface
 <tt>tapio <i>options</i> <i>device</i></tt>
 </blockquote>
 
-This program opens a previously created tun/tap device, sets its mode to 000 to indicate it is in use, and loops foverver copying the standard input to the tap device and whatever comes from the device to the standard output.
-
-On exit, it reverts the device's mode back to what it was before.
+This program opens a previously created tun/tap device and loops forever copying the standard input to the tap device and whatever comes from the device to the standard output.
 
 If the device it not specified, it tries <tt>tap0</tt>, <tt>tap1</tt>,... up to <tt>tap999</tt>.
+
+If it receives a SIGPIPE, it also sends a SIGPIPE to its parent and exits.
 
 Limitations
 -----------
@@ -26,8 +26,9 @@ Packets must be at least 20 bytes long.
 Options
 -------
 
-   * <tt>-i secs</tt>: generate keepalive packets every this many seconds. Useful when running under transports that do not have explicit termination such as UDP;
-   * <tt>-v</tt>: verbose;
+   * <tt>-i secs</tt>: generate keepalive packets every this many seconds. 
+   * <tt>-k num</tt>: exits if it does not receive num consecutive keepalive packets. Useful when running under transports that do not have explicit termination such as UDP.
+   * <tt>-v</tt>: verbose.
 
 See also
 --------
