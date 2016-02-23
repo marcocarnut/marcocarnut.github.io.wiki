@@ -7,7 +7,7 @@ Interface
 ---------
 
 <blockquote>
-<tt>tapio <i>device</i></tt>
+<tt>tapio <i>options</i> <i>device</i></tt>
 </blockquote>
 
 This program opens a previously created tun/tap device, sets its mode to 000 to indicate it is in use, and loops foverver copying the standard input to the tap device and whatever comes from the device to the standard output.
@@ -20,6 +20,14 @@ Limitations
 -----------
 
 Packets coming from or to the tap device or the standard input/output must be at most 4,096 bytes in length. Any more than that will be truncated.
+
+Packets must be at least 20 bytes long.
+
+Options
+-------
+
+   * <tt>-i secs</tt>: generate keepalive packets every this many seconds. Useful when running under transports that do not have explicit termination such as UDP;
+   * <tt>-v</tt>: verbose;
 
 See also
 --------
