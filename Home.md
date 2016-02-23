@@ -2,5 +2,5 @@ Testing.
 
 vpnbox programs:
 
-   * tapio
+   * [[tapio|TheTapioProgram]]
    * xorbox
