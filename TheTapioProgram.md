@@ -4,9 +4,9 @@ The tapio program
 Synopsis
 --------
 
-<blockquote><pre>
-tapio <i>device</i>
-<pre></blockquote>
+<blockquote>
+<tt>tapio <i>device</i></tt>
+</blockquote>
 
 This program opens a previously created tun/tap device, sets its mode to 000 to indicate it is in use, and loops foverver copying the standard input to the tap device and whatever comes from the device to the standard output.
 
