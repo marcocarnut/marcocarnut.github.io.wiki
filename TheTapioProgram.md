@@ -1,7 +1,7 @@
 The tapio program
 =================
 
-Copies data from tun/tap interface to the standard input/output, a basic building block for making VPNs (virtual private networks).
+Copies data from tun/tap interface to the standard input/output, a basic building block for creating VPNs (virtual private networks).
 
 Interface
 ---------
