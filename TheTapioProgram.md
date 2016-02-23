@@ -14,3 +14,14 @@ On exit, it reverts the device's mode back to what it was before.
 
 If the device it not specified, it tries <tt>tap0</tt>, <tt>tap1</tt>,... up to <tt>tap999</tt>.
 
+Limitations
+-----------
+
+Packets coming from or to the tap device or the standard input/output must be at most 4,096 bytes in length. Any more than that will be truncated.
+
+See also
+--------
+
+   * A minimal VPN with tapio and ucspi-*
+   * A compressing VPN with tapio, compressbox and ucspi-*
+   * A secure VPN with tapio, secretbox and ucspi-*
