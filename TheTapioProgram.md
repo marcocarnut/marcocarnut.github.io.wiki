@@ -26,7 +26,7 @@ Packets must be at least 20 bytes long.
 Options
 -------
 
-   * <tt>-i secs</tt>: generate keepalive packets every this many seconds. 
+   * <tt>-i secs</tt>: generate keepalive packets (20 zero bytes) every this many seconds. 
    * <tt>-k num</tt>: exits if it does not receive num consecutive keepalive packets. Useful when running under transports that do not have explicit termination such as UDP.
    * <tt>-v</tt>: verbose.
 
