@@ -14,7 +14,7 @@ This program opens a previously created tun/tap device and loops forever copying
 
 If the device it not specified, it tries <tt>tap0</tt>, <tt>tap1</tt>,... up to <tt>tap999</tt>.
 
-If it receives a SIGPIPE, it also sends a SIGPIPE to its parent and exits.
+If it receives a <tt>SIGPIPE</tt>, it also sends a <tt>SIGPIPE</tt> to its parent and exits.
 
 Limitations
 -----------
