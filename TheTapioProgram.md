@@ -1,8 +1,10 @@
 The tapio program
 =================
 
-Synopsis
---------
+Copies data from tun/tap interface to the standard input/output, a basic building block for making VPNs.
+
+Interface
+---------
 
 <blockquote>
 <tt>tapio <i>device</i></tt>
